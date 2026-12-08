@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata from this file."
+type: dataset
+title: 'Labels, analysis scripts and coding instructions for "A Taxonomy of the Observability Signals Defined by 24 Agent Frameworks"'
+authors:
+  - given-names: Arquimedes
+    family-names: Canedo
+  - given-names: Shrikant
+    family-names: Hake
+  - given-names: Chethan
+    family-names: Grama
+version: "1.0.0"
+# Data and documents: CC-BY-4.0; scripts: MIT (see README).
+license: CC-BY-4.0
+# doi: to be added when the release is archived
+keywords:
+  - observability
+  - LLM agents
+  - agent frameworks
+  - taxonomy
+  - content analysis

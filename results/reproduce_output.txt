@@ -1,0 +1,169 @@
+1. Corpus and labels
+  [match] definitions: 9455
+  [match] frameworks with labels: 24
+  [match] framework names in labels = frameworks in corpus.csv: True
+  [match] decided by agreement: 8724
+  [match] decided by adjudication: 731
+
+2. Family counts and shares (final labels, percent of all definitions)
+  [match] EXE count: 5606
+  [match] EXE share: 59.3
+  [match] CTX count: 602
+  [match] CTX share: 6.4
+  [match] OUT count: 267
+  [match] OUT share: 2.8
+  [match] ASR count: 120
+  [match] ASR share: 1.3
+  [match] RES count: 987
+  [match] RES share: 10.4
+  [match] GATE count: 431
+  [match] GATE share: 4.6
+  [match] IDA count: 664
+  [match] IDA share: 7.0
+  [match] HLT count: 161
+  [match] HLT share: 1.7
+  [match] NOFIT count: 154
+  [match] NOFIT share: 1.6
+  [match] AMBIG count: 261
+  [match] AMBIG share: 2.8
+  [match] OUTSCOPE count: 202
+  [match] OUTSCOPE share: 2.1
+  [match] not placed (NOFIT+AMBIG+OUTSCOPE): 617
+
+3. Presence of each family per framework (final labels)
+  [match] EXE: frameworks with >=1: 24
+  [match] EXE: frameworks with >=5: 24
+  [match] CTX: frameworks with >=1: 24
+  [match] CTX: frameworks with >=5: 20
+  [match] OUT: frameworks with >=1: 13
+  [match] OUT: frameworks with >=5: 11
+  [match] ASR: frameworks with >=1: 7
+  [match] ASR: frameworks with >=5: 5
+  [match] RES: frameworks with >=1: 24
+  [match] RES: frameworks with >=5: 24
+  [match] GATE: frameworks with >=1: 23
+  [match] GATE: frameworks with >=5: 16
+  [match] IDA: frameworks with >=1: 23
+  [match] IDA: frameworks with >=5: 20
+  [match] HLT: frameworks with >=1: 17
+  [match] HLT: frameworks with >=5: 13
+  frameworks with no outcome definition (11): AutoGen 0.4, BeeAI Framework, Claude Agent SDK, LangChain4j, Langroid, OpenAI Agents SDK, Semantic Kernel, Spring AI, Strands Agents, Vercel AI SDK, smolagents
+  frameworks with no assurance definition (17): AutoGen 0.4, BeeAI Framework, CAMEL, Claude Agent SDK, Google ADK, Haystack, LangChain+LangGraph, LangChain4j, Langroid, LlamaIndex, MetaGPT, OpenAI Agents SDK, Semantic Kernel, Spring AI, Strands Agents, Vercel AI SDK, smolagents
+  frameworks with no health definition (7): AutoGen 0.4, BeeAI Framework, LangChain+LangGraph, Langroid, MetaGPT, OpenAI Agents SDK, smolagents
+
+4. Outcome definitions and evaluation paths (final labels)
+  [match] outcome definitions in an evaluation path (of 267): 154
+  outcome definitions outside evaluation paths: 113
+  [match] outcomes outside evaluation paths, percent of all definitions: 1.2
+  [match] frameworks with an outcome definition outside evaluation paths: 6
+
+5. Agreement on the primary family (11 codes, all definitions): percent, Cohen's kappa
+  [match] A vs B: (92.3, 0.874)
+  [match] GPT vs final: (80.6, 0.709)
+  [match] Gemini vs final: (87.5, 0.793)
+  [match] GPT vs A: (79.1, 0.685)
+  [match] GPT vs B: (78.8, 0.68)
+  [match] Gemini vs A: (87.0, 0.784)
+  [match] Gemini vs B: (87.7, 0.793)
+  [match] GPT vs Gemini: (81.0, 0.708)
+  [match] A vs B, full-run definitions only (pilot = false): (92.2, 0.873)
+
+6. The five codings (final, A, B, GPT, Gemini): family shares, percent of definitions
+  [match] emission points (kind span, event, hook or metric): 2401
+  [match] EXE share (final, A, B, GPT, Gemini): (59.3, 59.9, 60.7, 51.5, 62.8)
+  [match] CTX share (final, A, B, GPT, Gemini): (6.4, 6.8, 6.5, 6.1, 5.8)
+  [match] OUT share (final, A, B, GPT, Gemini): (2.8, 2.9, 3.0, 3.2, 3.4)
+  [match] ASR share (final, A, B, GPT, Gemini): (1.3, 1.4, 1.2, 0.4, 0.5)
+  [match] RES share (final, A, B, GPT, Gemini): (10.4, 10.5, 10.5, 9.9, 10.2)
+  [match] GATE share (final, A, B, GPT, Gemini): (4.6, 4.8, 4.5, 5.1, 3.6)
+  [match] IDA share (final, A, B, GPT, Gemini): (7.0, 6.8, 6.8, 8.0, 5.6)
+  [match] HLT share (final, A, B, GPT, Gemini): (1.7, 1.8, 1.9, 1.6, 1.7)
+  [match] NOFIT share (final, A, B, GPT, Gemini): (1.6, 1.3, 1.4, 2.2, 1.0)
+  [match] AMBIG share (final, A, B, GPT, Gemini): (2.8, 2.0, 1.8, 9.4, 4.2)
+  [match] OUTSCOPE share (final, A, B, GPT, Gemini): (2.1, 1.7, 1.6, 2.6, 1.2)
+  [match] EXE share per emission point: (74.2, 73.6, 75.0, 70.7, 77.8)
+  [match] CTX share per emission point: (5.9, 6.2, 6.2, 4.2, 4.5)
+  [match] OUT share per emission point: (1.3, 1.5, 1.5, 1.0, 1.4)
+  [match] ASR share per emission point: (1.1, 1.2, 1.1, 0.5, 0.3)
+  [match] RES share per emission point: (4.2, 4.3, 4.2, 3.9, 4.0)
+  [match] GATE share per emission point: (3.7, 4.1, 3.8, 4.0, 3.0)
+  [match] IDA share per emission point: (0.8, 0.9, 0.7, 0.7, 0.2)
+  [match] HLT share per emission point: (2.6, 2.9, 3.0, 2.1, 2.6)
+  [match] NOFIT share per emission point: (1.1, 1.2, 0.8, 0.4, 0.9)
+  [match] AMBIG share per emission point: (2.0, 1.6, 1.5, 9.0, 3.5)
+  [match] OUTSCOPE share per emission point: (3.0, 2.6, 2.2, 3.5, 1.7)
+  [match] final: execution is the largest family in every framework: True
+  [match] A: execution is the largest family in every framework: True
+  [match] B: execution is the largest family in every framework: True
+  [match] GPT: execution is the largest family in every framework: True
+  [match] Gemini: execution is the largest family in every framework: True
+  [match] final: frameworks with no outcome definition: 11
+  [match] final: frameworks with no outcome definition outside evaluation paths: 18
+  [match] A: frameworks with no outcome definition: 11
+  [match] A: frameworks with no outcome definition outside evaluation paths: 17
+  [match] B: frameworks with no outcome definition: 11
+  [match] B: frameworks with no outcome definition outside evaluation paths: 18
+  [match] GPT: frameworks with no outcome definition: 11
+  [match] GPT: frameworks with no outcome definition outside evaluation paths: 14
+  [match] Gemini: frameworks with no outcome definition: 11
+  [match] Gemini: frameworks with no outcome definition outside evaluation paths: 19
+  [match] final: not placed: 617
+  [match] A: not placed: 475
+  [match] B: not placed: 451
+  [match] GPT: not placed: 1345
+  [match] Gemini: not placed: 603
+  [match] A: final assurance definitions placed in outcomes: 1
+  [match] B: final assurance definitions placed in outcomes: 8
+  [match] GPT: final assurance definitions placed in outcomes: 40
+  [match] Gemini: final assurance definitions placed in outcomes: 47
+
+7. Agreement by the rule coder A cited first (first rule in rule_cited_A): n, A vs B %, GPT vs final %, Gemini vs final %
+  [match] R1: (6811, 94, 80, 90)
+  [match] R2: (790, 97, 90, 96)
+  [match] R3: (262, 77, 77, 69)
+  [match] R4: (334, 93, 72, 75)
+  [match] R5: (367, 91, 68, 78)
+  [match] R6: (337, 94, 88, 88)
+  [match] R7: (135, 93, 88, 95)
+  [match] R8: (167, 98, 88, 93)
+  [match] R9: (21, 57, 71, 52)
+  [match] R10: (231, 55, 71, 50)
+
+8. Check coder on its 600-definition stratified sample
+  [match] definitions in the sample: 600
+  [match] check coder vs final: unweighted %, kappa, weighted %, kappa: (74.3, 0.716, 85.4, 0.774)
+  [match] check coder vs A: unweighted %, kappa, weighted %, kappa: (73.2, 0.702, 85.0, 0.767)
+  [match] check coder vs B: unweighted %, kappa, weighted %, kappa: (75.0, 0.722, 85.6, 0.775)
+  [match] stratum agreed-EXE: n, agreement with final %: (40, 88)
+  [match] stratum agreed-CTX: n, agreement with final %: (40, 85)
+  [match] stratum agreed-OUT: n, agreement with final %: (40, 90)
+  [match] stratum agreed-ASR: n, agreement with final %: (40, 68)
+  [match] stratum agreed-RES: n, agreement with final %: (40, 95)
+  [match] stratum agreed-GATE: n, agreement with final %: (40, 98)
+  [match] stratum agreed-IDA: n, agreement with final %: (40, 98)
+  [match] stratum agreed-HLT: n, agreement with final %: (40, 88)
+  [match] stratum does-not-fit-agreed: n, agreement with final %: (140, 69)
+  [match] stratum adjudicated: n, agreement with final %: (140, 48)
+  [match] agreed-ASR definitions the check coder put in outcomes (of 40): 9
+  [match] check coder not placed (of 600): 133
+  [match] final label not placed (of the 600): 211
+  [match] coder A vs coder B on the sample: %, kappa (2 decimals): (76.7, 0.74)
+
+9. Confidence judge on 150 adjudicated conflicts
+  [match] re-rulings: 150
+  [match] all judged definitions are adjudicated: True
+  [match] adjudicated_family equals the final label: True
+  [match] adjudicator_side equals adjudicated_for_coder: True
+  [match] judge_side follows from judge_agrees_with and judge_X_is_coder: True
+  [match] same family as the adjudicator: 101
+  [match] family kappa (judge vs adjudicator): 0.622
+  [match] side agreement raw %: 67.3
+  [match] side agreement expected by chance %: 44.9
+  [match] side kappa (2 decimals): 0.41
+  [match] judge side counts: {'A': 77, 'B': 65, 'neither': 8}
+  [match] adjudicator side counts: {'A': 76, 'B': 64, 'neither': 10}
+  [match] rulings with high confidence: 0
+  [match] destinations of the changed rulings: {'CTX': 8, 'NOFIT': 13, 'AMBIG': 4, 'OUT': 3, 'EXE': 6, 'OUTSCOPE': 2, 'HLT': 5, 'IDA': 5, 'GATE': 3}
+  [match] execution share change if the judge's net change is scaled to all adjudicated (points): -1.13
+
+146 of 146 checks match.

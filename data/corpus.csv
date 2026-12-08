@@ -1,0 +1,27 @@
+framework,type,repository_url,language,licence,pinned_commit
+LangChain+LangGraph,framework,https://github.com/langchain-ai/langchain and https://github.com/langchain-ai/langgraph,Python,MIT,2baf2f3 and 40a2e6d
+CrewAI,framework,https://github.com/crewAIInc/crewAI,Python,MIT,42ae4bf
+AutoGen 0.4,framework,https://github.com/microsoft/autogen,Python,CC-BY-4.0 docs + MIT code (LICENSE-CODE),027ecf0
+AG2,framework,https://github.com/ag2ai/ag2,Python,Apache-2.0,e1c8857
+OpenAI Agents SDK,framework,https://github.com/openai/openai-agents-python,Python,MIT,26345c1
+Google ADK,framework,https://github.com/google/adk-python,Python,Apache-2.0,7d56ef8
+Semantic Kernel,framework,https://github.com/microsoft/semantic-kernel,Python/.NET/Java,MIT,cc8a15f
+Microsoft Agent Framework,framework,https://github.com/microsoft/agent-framework,Python/.NET,MIT,2d9cc3f
+LlamaIndex,framework,https://github.com/run-llama/llama_index,Python,MIT,cb4c917
+Pydantic AI,framework,https://github.com/pydantic/pydantic-ai,Python,MIT,36529f3
+smolagents,framework,https://github.com/huggingface/smolagents,Python,Apache-2.0,96f33fa
+Claude Agent SDK,framework,https://github.com/anthropics/claude-agent-sdk-python,Python,MIT,f752934
+Haystack,framework,https://github.com/deepset-ai/haystack,Python,Apache-2.0,5fa8cff
+Strands Agents,framework,https://github.com/strands-agents/sdk-python,Python,Apache-2.0,29d006e
+Mastra,framework,https://github.com/mastra-ai/mastra,TypeScript,Apache-2.0 with ee/ directories under a separate license,16cb9f85
+Agno,framework,https://github.com/agno-agi/agno,Python,Apache-2.0,ff9b86d
+Vercel AI SDK,framework,https://github.com/vercel/ai,TypeScript,Apache-2.0,e27cc64
+CAMEL,framework,https://github.com/camel-ai/camel,Python,Apache-2.0,24fde60
+Langroid,framework,https://github.com/langroid/langroid,Python,MIT,043b370
+BeeAI Framework,framework,https://github.com/i-am-bee/beeai-framework,Python/TypeScript,Apache-2.0,6037ee2
+LangChain4j,framework,https://github.com/langchain4j/langchain4j,Java,Apache-2.0,872eca4
+Spring AI,framework,https://github.com/spring-projects/spring-ai,Java,Apache-2.0,ecb1eaa
+Deep Agents,framework,https://github.com/langchain-ai/deepagents,Python,MIT,a2ad7b8
+MetaGPT,framework,https://github.com/FoundationAgents/MetaGPT,Python,MIT,11cdf46
+OpenTelemetry GenAI semantic conventions,standard,https://github.com/open-telemetry/semantic-conventions-genai,YAML/Markdown,Apache-2.0,06ec68e722c4
+OpenInference,standard,https://github.com/Arize-ai/openinference,Python/spec,Apache-2.0,744ab3931479

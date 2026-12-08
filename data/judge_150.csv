@@ -1,0 +1,151 @@
+signal_id,adjudicated_family,adjudicator_side,judge_family,judge_rule,judge_agrees_with,judge_X_is_coder,judge_side,judge_confidence,judge_reason
+langchain4j-m0413,EXE,A,EXE,R1,Y,B,A,medium,"A finish timestamp on an executed-tool record is tool call evidence, not a per-call latency measure."
+metagpt-m0026,OUT,A,CTX,R1,X,B,B,low,"The field types an entry in the experience pool, which is a memory write; it is not an evaluation of a response."
+pydantic-ai-m0433,OUT,A,OUT,R5,Y,B,A,medium,"Aggregated evaluator labels over report cases are scores on responses, not test case definitions."
+agno-m0235,AMBIG,A,AMBIG,R10,X,A,A,medium,"The contents of ToolCallMetrics are not shown, so the object (timing, counts, other) cannot be told."
+ag2-m0119,AMBIG,A,AMBIG,R10,X,A,A,low,"The record does not say what the aggregation counts, so EXE versus HLT cannot be decided."
+langchain4j-m0167,RES,B,RES,R1,X,B,B,medium,"The object is the duration of one guardrail execution, a per-call latency (R8), not the guardrail result."
+beeai-m0258,AMBIG,neither,CTX,R1,Y,B,A,low,"The field carries the request (input) given to the agent run, which is input content."
+llamaindex-m0061,NOFIT,B,NOFIT,R1,X,B,B,low,Token-level log-probability of model output is not described by any family.
+crewai-m0646,EXE,B,CTX,R1,X,A,A,medium,The object is a memory query (memory read) that failed; R2 only separates per-event errors from HLT aggregates.
+pydantic-ai-m0022,IDA,A,IDA,R1,Y,B,A,medium,The host the model call contacts is an access-footprint host.
+spring-ai-m0147,EXE,B,NOFIT,R1,X,A,A,low,A model request parameter (image size) is call configuration that no family covers.
+agent-framework-m0233,EXE,A,EXE,R1,X,A,A,low,"Only the interception point after a tool call is shown, with no guardrail or permission decision in the record."
+crewai-m0877,EXE,neither,AMBIG,R10,Y,B,A,low,"A flow pause could be a human-approval pause (GATE) or plain execution state (EXE), and the record does not show the cause."
+crewai-m0772,AMBIG,B,OUT,R5,X,A,A,low,The field belongs to a task evaluation event and names the subject of the evaluation.
+langchain-m0167,OUTSCOPE,A,EXE,R1,X,B,B,medium,"The handler emits the run tree to the console, so it is an execution trace output and not a non-emitted configuration."
+deepagents-m0297,EXE,B,NOFIT,R1,X,A,A,low,Polling of the messaging-channel adapter is not an agent-loop object and fits no family.
+mastra-m0267,EXE,A,EXE,R1,X,A,A,low,"A tool call id on the interruption output is execution structure, and the record does not show an approval decision."
+agent-framework-m0288,OUTSCOPE,A,OUTSCOPE,R3,X,A,A,low,"This is a control-flow exception class that stops middleware, with no recorded reason or record of the act."
+agent-framework-m0105,EXE,B,EXE,R1,X,B,B,low,"An external request raised by a workflow executor is a workflow execution event, and nothing in the record makes it an approval."
+crewai-m0755,EXE,B,NOFIT,R1,X,A,A,low,An OS process-suspend signal event is not described by any family.
+langroid-m0008,AMBIG,B,AMBIG,R10,Y,A,B,low,Only an empty callback slot for getting user input is shown; whether it records an approval (GATE) or a conversation turn (EXE) is missing.
+claude-agent-sdk-m0036,AMBIG,A,AMBIG,R10,Y,B,A,low,"The meaning of origin kind observer is not given (principal IDA, provenance GATE, or message structure EXE)."
+crewai-m0897,NOFIT,B,NOFIT,R1,X,B,B,low,"A count of agents in a crew is a deployment-structure fact, not a capability inventory or another family object."
+vercel-ai-m0464,CTX,A,CTX,R1,X,A,A,low,The schema requested of the model is part of the request context sent to it.
+spring-ai-m0043,IDA,B,IDA,R6,X,B,B,medium,The provider value identifies which model system served the call; model identity is IDA.
+crewai-m0547,EXE,A,NOFIT,R1,neither,A,neither,low,"A callbacks list on the event is harness configuration that is emitted, so it is not OUTSCOPE, but no family describes it."
+llamaindex-m0183,CTX,A,EXE,R1,Y,A,B,low,"A trace around index document maintenance is an execution trace, not a runtime retrieval or memory read."
+vercel-ai-m0551,EXE,B,CTX,R1,X,A,A,medium,"Reranking documents is a retrieval step, so the span observes retrieval results."
+llamaindex-m0301,EXE,A,EXE,R1,Y,B,A,medium,"A query engine span covers composite execution (retrieval plus synthesis), so it is an execution span."
+metagpt-m0147,OUTSCOPE,A,OUTSCOPE,R1,X,A,A,low,"An end-of-stream delimiter constant is a protocol marker, not an observation."
+deepagents-m0306,NOFIT,A,NOFIT,R1,Y,B,A,low,Inbound-media completion in the messaging-channel adapter is not an agent-loop object and fits no family.
+pydantic-ai-m0115,AMBIG,B,AMBIG,R10,Y,A,B,low,"Only the key source is shown, so what the concurrency-wait source denotes (EXE or RES) is missing."
+adk-m0056,EXE,A,EXE,R1,X,A,A,low,"The span wraps a harness step that handles context caching, and no context content or resource measure is recorded."
+crewai-m0088,IDA,A,IDA,R1,Y,B,A,medium,The agent role on a message-sent event identifies the acting principal.
+mastra-m0316,AMBIG,B,AMBIG,R10,Y,A,B,low,The request-context snapshot is an arbitrary map with no content shown (CTX versus IDA).
+langchain-m0258,EXE,B,OUTSCOPE,R1,X,A,A,medium,An abstract extension point for stream projections is not itself an emitted observation.
+langchain-m0159,CTX,B,CTX,R1,Y,A,B,low,The inputs to a run are input content.
+pydantic-ai-m0461,OUTSCOPE,A,OUTSCOPE,R1,X,A,A,low,The final output of a graph run is business logic output.
+pydantic-ai-m0379,EXE,A,EXE,R2,X,A,A,medium,"The stacktrace of a failed evaluator is a per-event error record, not an evaluation score."
+agno-m0007,AMBIG,A,AMBIG,R10,Y,B,A,low,The record does not show whether output_model is a model identity (IDA) or an output schema (CTX).
+camel-m0060,NOFIT,A,NOFIT,R1,X,A,A,medium,A model request configuration dict is call configuration that no family covers.
+spring-ai-m0003,EXE,B,HLT,R1,X,A,A,low,"A Micrometer HTTP-client request observation meters transport traffic, not agent-loop execution."
+pydantic-ai-m0182,AMBIG,B,AMBIG,R10,Y,A,B,low,"The arbitrary application metadata dict has no stated content, so no single family can be assigned."
+beeai-m0062,OUTSCOPE,A,OUTSCOPE,R1,X,A,A,low,"The final answer text is the agent product output, not an observation."
+ag2-m0029,EXE,B,IDA,R1,Y,B,A,low,"The span type marks spans for agent resume, skill and rule set changes, which are capability-inventory changes."
+openai-agents-m0196,AMBIG,A,AMBIG,R10,Y,B,A,low,The generic data dict of sandbox audit events has no content shown (EXE or IDA access footprint).
+ag2-m0337,AMBIG,B,IDA,R1,X,A,A,low,"The audit kind records setting an agent resume, skills or rules, which concerns its capability inventory."
+claude-agent-sdk-m0272,HLT,B,AMBIG,R9,neither,A,neither,low,The name of an MCP server in a connection-status entry fits both capability inventory (IDA) and availability (HLT) equally.
+claude-agent-sdk-m0164,RES,A,RES,R1,Y,B,A,low,"The reason overage is disabled in rate-limit status describes quota consumption, a resource."
+vercel-ai-m0363,OUTSCOPE,A,OUTSCOPE,R1,X,A,A,low,A hook that runs a tool inside a telemetry context propagates context and emits no observation itself.
+metagpt-m0148,AMBIG,A,AMBIG,R10,Y,B,A,low,The record does not state what resources the reporter posts.
+strands-m0195,GATE,A,GATE,R3,X,A,A,low,"The attribute records that a cancellation stopped the span, a record of a stop act (act_record yes)."
+vercel-ai-m0139,AMBIG,neither,CTX,R1,X,A,A,low,The request information of the final step is the request content sent to the model.
+crewai-m0553,EXE,B,NOFIT,R1,Y,B,A,medium,A sampling seed is model call configuration that no family covers.
+llamaindex-m0074,OUTSCOPE,A,OUTSCOPE,R1,Y,B,A,medium,The streamed response generator is the business output itself.
+langroid-m0020,IDA,B,IDA,R1,X,B,B,low,The sender name in the message log identifies the acting principal.
+metagpt-m0059,GATE,A,GATE,R3,X,A,A,medium,"The warning records that the max-loop cap acted, so it is a record of a control act (act_record yes)."
+pydantic-ai-m0190,EXE,A,IDA,R1,X,B,B,low,The provider that owns the environment used is part of the access footprint.
+vercel-ai-m0055,AMBIG,neither,AMBIG,R10,neither,A,neither,low,The record does not show whether the raw response data is call metadata (EXE) or the embedding output itself (OUTSCOPE).
+agent-framework-m0409,AMBIG,A,AMBIG,R10,Y,B,A,low,The generic workflow-event payload has no stated type or content.
+deepagents-m0154,AMBIG,neither,CTX,R6,Y,B,A,low,"A prompt identifier is prompt identity, which is CTX."
+vercel-ai-m0315,EXE,A,CTX,R7,Y,A,B,low,"A correlation id takes the family of the call it identifies, here a rerank (retrieval) call."
+crewai-m0064,IDA,B,IDA,R1,Y,A,B,medium,The name of the remote agent delegated to identifies a principal in the delegation chain.
+llamaindex-m0032,OUTSCOPE,B,OUTSCOPE,R1,X,B,B,low,The structured output of the agent is business output.
+mastra-m0072,EXE,A,NOFIT,R1,neither,B,neither,low,Embedding dimension is a model call parameter or property that no family covers.
+pydantic-ai-m0125,EXE,A,CTX,R1,Y,A,B,low,The number of inputs embedded describes the retrieval or grounding content of the call.
+pydantic-ai-m0259,EXE,B,EXE,R1,Y,A,B,medium,Routing questions on a decision-model span record decision structure.
+adk-m0308,NOFIT,B,NOFIT,R1,X,B,B,medium,A top_p sampling parameter is call configuration that no family covers.
+openai-agents-m0103,AMBIG,A,AMBIG,R10,Y,B,A,low,The contents of RunContextWrapper are not shown.
+llamaindex-m0236,AMBIG,A,AMBIG,R10,X,A,A,low,The content of the additional kwargs dict is not stated.
+mastra-m0216,NOFIT,B,AMBIG,R10,X,A,A,low,A timestamp on an exported metric does not show which object the metric observes.
+pydantic-ai-m0244,AMBIG,A,AMBIG,R10,Y,B,A,low,The object an application-defined custom event observes is not stated.
+agent-framework-m0304,CTX,A,EXE,R1,X,B,B,low,"A message identifier is structural correlation of the message flow, not context content."
+ag2-m0133,AMBIG,A,AMBIG,R10,Y,B,A,low,The payload of an unrecognized event has no described content.
+crewai-m0555,EXE,A,NOFIT,R1,Y,A,B,low,A frequency penalty sampling setting is call configuration that no family covers.
+agno-m0827,AMBIG,neither,AMBIG,R9,neither,B,neither,low,Update timestamp of a stored session fits EXE (state persistence) and CTX (session memory store) equally; record gives no more.
+crewai-m0329,IDA,B,IDA,R1,X,B,B,medium,"The field observes the agent's role, an identity of the acting agent, not the evaluation outcome itself."
+smolagents-m0066,CTX,A,CTX,R1,Y,B,A,low,"Role label of chat messages that form the model's input context; it marks content, not a tool-call execution record."
+llamaindex-m0035,OUTSCOPE,A,OUTSCOPE,R1,Y,B,A,medium,"The structured response is the agent's business output carried in the event, not an observation of execution."
+crewai-m0114,IDA,A,IDA,R1,Y,B,A,medium,Name of the remote agent in an A2A exchange identifies the acting principal in a delegation.
+ag2-m0090,ASR,A,OUT,R5,X,B,B,low,Identifier on a task-evaluated event takes the evaluation event's family; nothing shows a test-set definition.
+pydantic-ai-m0131,GATE,B,GATE,R3,Y,A,B,low,A stop (cancellation) with an exception record of the act is a GATE record with act_record yes under R3.
+crewai-m0023,OUTSCOPE,B,OUTSCOPE,R1,Y,A,B,medium,"Pydantic-typed crew output is pure business output, not an observation."
+mastra-m0171,NOFIT,B,NOFIT,R1,X,B,B,medium,"Object is loss in the telemetry exporter pipeline itself, which no family describes; per-event hook, not an aggregate HLT signal."
+mastra-m0187,AMBIG,neither,AMBIG,R10,neither,A,neither,low,Insufficient evidence: free-form user tags with no stated object; content of tags not shown.
+langchain4j-m0142,AMBIG,A,AMBIG,R10,Y,B,A,medium,Insufficient evidence: contents of the generic metadata map are not shown.
+vercel-ai-m0477,NOFIT,B,NOFIT,R1,X,B,B,low,"Object is a model request sampling setting (top_k), call configuration that no family describes."
+agno-m0253,NOFIT,B,NOFIT,R1,Y,A,B,medium,"Deployment interface list in vendor product telemetry; not the agent's capability inventory, no family fits."
+haystack-m0135,AMBIG,B,NOFIT,R1,Y,B,A,low,"Object is the severity label of a log record, which no family describes; not an aggregate HLT measure."
+langchain-m0086,OUTSCOPE,A,OUTSCOPE,R1,X,A,A,low,"The generated chat message is the model's core return value, pure output rather than an observation."
+agno-m0142,IDA,B,IDA,R1,Y,A,B,low,"The field observes which agent produced the case result, an agent identity (R6), not the score or test definition."
+mastra-m0049,CTX,A,EXE,R1,Y,A,B,low,"Generic input of a span of any type (agent, tool, model) is part of the execution trace record, not specifically context."
+agent-framework-m0530,CTX,B,CTX,R1,X,B,B,medium,gen_ai.tool.message records a tool-role message in the conversation content given to the model.
+mastra-m0147,NOFIT,B,NOFIT,R1,X,B,B,medium,"Drop event of the observability pipeline is telemetry self-monitoring; no family describes it and it is per-event, not aggregate."
+smolagents-m0102,EXE,B,GATE,R3,X,A,A,medium,"Step limit stopping the agent with a recorded exception is a record of a stop act, GATE with act_record yes."
+langchain4j-m0235,CTX,A,CTX,R6,X,A,A,medium,"Callback around fetching an MCP prompt observes prompt-template retrieval, which is CTX."
+mastra-m0002,EXE,A,OUTSCOPE,R1,X,B,B,low,"An exporter class is a delivery mechanism, not itself an observation of any object."
+haystack-m0147,NOFIT,B,NOFIT,R1,Y,A,B,medium,Static host hardware spec in product telemetry (never populated) is not resource metering; no family fits.
+agno-m0841,EXE,A,IDA,R6,X,B,B,low,Workflow name identifies the acting agent program; per R7 the session store only sets granularity.
+ag2-m0117,AMBIG,B,GATE,R3,Y,B,A,low,"A halt is a stop act and the HaltEvent with alerts is its record, so GATE with act_record yes; trigger is thin."
+mastra-m0212,EXE,B,EXE,R1,Y,A,B,low,"Correlation context links a log record to its trace and span, i.e. execution trace structure."
+llamaindex-m0171,CTX,B,CTX,R1,X,B,B,medium,"The field holds grounding context strings, not a score, so the object is context even inside an evaluation result."
+crewai-m0521,EXE,B,EXE,R2,Y,A,B,medium,A per-event error record of a failed knowledge query is EXE evidence under R2.
+agno-m0205,OUTSCOPE,B,OUTSCOPE,R3,X,B,B,medium,Flag directing the loop to stop after a tool call is a control setting with no record of the act.
+beeai-m0311,CTX,A,CTX,R1,Y,B,A,low,Input to the embedding model is content to be embedded (retrieval/context material).
+mastra-m0275,OUTSCOPE,neither,EXE,R1,Y,A,B,low,"Generated text recorded as the result of a model generation step is execution output, not context content."
+mastra-m0441,IDA,A,IDA,R6,Y,B,A,low,"MCP server version identifies the version of the tool provider used, identity with version_identity yes."
+ag2-m0128,IDA,B,IDA,R1,X,B,B,low,"The field names the agent, the acting principal, rather than the failure itself."
+openai-agents-m0253,AMBIG,A,AMBIG,R10,X,A,A,medium,Insufficient evidence: content of the user-supplied metadata bag on the turn span is not stated.
+metagpt-m0152,OUTSCOPE,A,OUTSCOPE,R1,X,A,A,medium,"A setter for the report function is configuration, not an emitted observation."
+metagpt-m0094,OUTSCOPE,A,OUTSCOPE,R1,Y,B,A,low,"Code produced by a task is business output of the agent, not an observation."
+mastra-m0154,NOFIT,B,NOFIT,R1,Y,A,B,low,"Error on a telemetry drop event describes the observability pipeline itself, not agent execution, so R2 does not apply."
+langroid-m0013,EXE,B,EXE,R1,X,B,B,low,"Callback slot fired at the start of an agent response is an execution hook point, even if the default is a no-op."
+camel-m0210,AMBIG,neither,AMBIG,R10,neither,A,neither,low,Insufficient evidence: content of the generic trace metadata dict is not shown.
+camel-m0215,EXE,A,NOFIT,R1,X,B,B,low,"Model sampling parameters are request configuration, which no family describes."
+spring-ai-m0013,EXE,A,EXE,R1,Y,B,A,low,"Handler logs the completion output of a chat client call, an execution output rather than prompt or context content."
+crewai-m0944,NOFIT,B,NOFIT,R1,X,B,B,low,"Pre-truncation size of a telemetry attribute measures the telemetry payload, not an agent resource."
+pydantic-ai-m0346,ASR,A,OUT,R5,Y,A,B,low,"A report evaluator produces evaluation results over an experiment, a score, not a test-case definition."
+haystack-m0152,NOFIT,A,NOFIT,R1,Y,B,A,medium,Pipeline id in anonymous vendor product-usage telemetry is not an agent observation of any family.
+agno-m0172,RES,A,RES,R1,Y,B,A,low,Key naming a model role under RunMetrics.details attributes usage metrics by model role.
+crewai-m0033,AMBIG,A,AMBIG,R10,Y,B,A,low,Insufficient evidence: content of fingerprint_metadata is not shown.
+vercel-ai-m0148,GATE,A,GATE,R3,Y,B,A,low,"Abort reason accompanies the record of a stop act, which R3 makes GATE with act_record yes."
+spring-ai-m0002,EXE,B,HLT,R2,Y,B,A,low,"Micrometer HTTP client observation yields request timers and counters, aggregate traffic/health instruments."
+haystack-m0082,OUTSCOPE,B,OUTSCOPE,R1,X,B,B,low,"Start-of-block flag on a streaming chunk is output stream formatting, not an observation."
+deepagents-m0047,GATE,B,GATE,R1,X,B,B,low,"Source marker attributing messages to the auto-mode classifier is provenance, which the codebook places in GATE."
+mastra-m0140,AMBIG,B,AMBIG,R10,X,B,B,low,Insufficient evidence: untyped OTLP logs envelope; which signal it carries is not shown.
+vercel-ai-m0583,NOFIT,B,NOFIT,R1,Y,A,B,low,"Output-mode setting recorded on a span is call configuration, which no family describes."
+mastra-m0056,EXE,A,NOFIT,R1,X,B,B,low,"Requested max output tokens is a call configuration parameter, not token usage, so no family fits."
+openai-agents-m0168,IDA,B,IDA,R1,X,B,B,low,Current agent of a run identifies the acting agent principal; handoff state is secondary.
+crewai-m0750,NOFIT,neither,EXE,R1,Y,B,A,low,A per-event process signal on the event bus is a harness event; HLT is for aggregates (R2 logic).
+mastra-m0102,NOFIT,B,NOFIT,R1,X,B,B,low,Loop concurrency setting is configuration recorded on a span; no family describes it.
+mastra-m0116,AMBIG,B,AMBIG,R10,X,B,B,low,Insufficient evidence: what the free-form tags on log records denote is not stated.
+claude-agent-sdk-m0135,OUTSCOPE,A,OUTSCOPE,R1,Y,B,A,low,"Final result text of a run is the agent's product output, not an observation."
+llamaindex-m0161,OUTSCOPE,B,OUTSCOPE,R1,X,B,B,medium,"Unformatted response text is business output of the chat engine, not an observation."
+haystack-m0151,NOFIT,A,NOFIT,R1,Y,B,A,medium,Anonymous vendor product-usage event about pipeline runs is not an agent observation in any family.
+agno-m0284,IDA,B,IDA,R1,Y,A,B,medium,"User id associated with a session identifies the principal; R7 makes it session granularity, and nothing shows resource attribution."
+vercel-ai-m0073,AMBIG,A,AMBIG,R10,X,A,A,low,"Insufficient evidence: opaque provider metadata, contents not shown."
+spring-ai-m0111,EXE,A,NOFIT,R1,Y,A,B,low,"Temperature is a model request sampling setting, call configuration that no family describes."
+deepagents-m0335,NOFIT,A,HLT,R1,X,B,B,low,"Bridge-ready log signals availability of a channel integration, an availability symptom."
+adk-m0070,EXE,B,NOFIT,R1,X,A,A,low,"Token log-probabilities describe model output uncertainty, which no family covers."
+langchain4j-m0312,IDA,A,IDA,R6,X,A,A,low,"Provider name value identifies the model provider, part of model identity."
+langchain4j-m0291,EXE,B,NOFIT,R1,Y,B,A,low,"Presence penalty is a model request sampling setting, call configuration that no family describes."
+vercel-ai-m0391,IDA,B,IDA,R6,X,B,B,low,"Provider identifier names the model provider used, part of model identity."
+agno-m0690,EXE,B,GATE,R4,X,A,A,low,"Step id on a step-executor paused event belongs to the pause record, which R4 places in GATE; the pause cause is thin."
+openai-agents-m0125,EXE,A,HLT,R1,X,B,B,low,Connection status of the realtime model link is a service availability symptom.
+agno-m0263,RES,A,HLT,R1,Y,A,B,low,Daily per-model invocation counts are aggregate counters of traffic; no tokens or cost shown for RES.
+crewai-m0197,EXE,A,IDA,R1,X,B,B,low,"The field records the authentication scheme used, part of the credential/access footprint, not the error itself."
+agent-framework-m0273,OUTSCOPE,B,OUTSCOPE,R1,X,B,B,low,"Streaming flag on middleware context is configuration, not an emitted observation."
+agno-m0472,GATE,A,GATE,R3,X,A,A,low,"Cancellation stage is a machine-readable record of where a stop act took place, GATE with act_record yes."
+pydantic-ai-m0375,ASR,A,AMBIG,R10,neither,B,neither,low,Insufficient evidence: content of the task-run metrics is not shown (could be RES usage or OUT evaluation input).
